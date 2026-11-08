@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title">
+  <title id="title">TEDx</title>
+  <rect width="100" height="100" rx="12" fill="#fff"/>
+  <g fill="#e62b1e">
+    <path d="M5 34h24v8h-8v26h-9V42H5zM32 34h23v8H41v5h13v8H41v5h14v8H32z"/>
+    <path fill-rule="evenodd" d="M59 34h13c12 0 18 6 18 17S84 68 72 68H59zm9 8v18h4c6 0 9-3 9-9s-3-9-9-9z" transform="translate(-1 0) scale(.86 1)"/>
+    <path d="m79 45 6 10-7 13h9l4-7 4 7h5l-6-13 6-10h-8l-3 5-3-5z"/>
+  </g>
+</svg>
